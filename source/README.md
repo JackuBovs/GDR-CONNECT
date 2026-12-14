@@ -1,0 +1,1 @@
+Corresponding source: extract GDR-Connect-3.15B1-corresponding-source.zip, overlay audio-CP16/ at the extracted project root, and build with Node 22 and npm ci; npm run build:page or npm run build. AGPL-3.0-only.

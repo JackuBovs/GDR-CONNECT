@@ -1,7 +1,7 @@
 # GDR-CONNECT — TEST
 
-Unofficial modified Connect for Atlas VTT, GDR.3.15B host / GDR.3.15B1 web client (14 December 2026).
+GDR.3.15B1 + AUDIO CP16 experimental web client; corresponding host audio candidate CP15.
 Upstream: https://github.com/evolJoaoBento/atlas-vtt-connect
-License: AGPL-3.0-only. See LICENSE and THIRD_PARTY_NOTICES.md.
-The modified corresponding source is in source/GDR-Connect-3.15B1-corresponding-source.zip (including build scripts and vendored modules). Extract it, use Node.js 22, run npm ci and npm run build:page. The browser build is in docs/. Host build: npm run build.
-This is the TEST distribution only. No campaign, vault, player data, map, credential or local host configuration is included. Online access still requires a session invitation and GM admission.
+License AGPL-3.0-only. See LICENSE and THIRD_PARTY_NOTICES.md.
+Corresponding source: extract source/GDR-Connect-3.15B1-corresponding-source.zip, then overlay the files in source/audio-CP16/ (paths relative to source root). Node 22, npm ci, npm run build:page. Host: npm run build.
+Browser audio requires explicit GM enablement and admitted player opt-in. Only Atlas native table mix, not microphone or system capture. Experimental TEST only; no campaign data.
