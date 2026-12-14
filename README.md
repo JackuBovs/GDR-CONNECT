@@ -8,3 +8,6 @@ Browser audio requires explicit GM enablement and admitted player opt-in. Only A
 
 GDR.3.16A player sheet workspace added on top of AUDIO CP16 (TEST): responsive sections, authorized resources and roll references, CSP-safe card fallback.
 Corresponding source: extract the base archive, overlay audio-CP16, then overlay sheet-3.16A, in that order.
+
+GDR.3.16B compact workspace: automatically loaded authorized resource editor, draft +/- and explicit save, audio control hidden while sheet open.
+Corresponding source: extract the base archive, overlay audio-CP16, sheet-3.16A, then compact-3.16B, in that order.
